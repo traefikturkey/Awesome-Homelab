@@ -8,6 +8,7 @@ links to self hosted services and free services for homelabbing
   - Awesome-Selfhosted - https://github.com/awesome-selfhosted/awesome-selfhosted
   - Awesome Storage - https://github.com/okhosting/awesome-storage
   - Awesome Terraform - https://github.com/shuaibiyy/awesome-terraform
+  - Mike Royal's Self Hosted Guid - https://github.com/mikeroyal/Self-Hosting-Guide
 
 # Automation - Free Tier
   - Pipedream - https://pipedream.com/
