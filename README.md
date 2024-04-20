@@ -30,6 +30,9 @@ links to self hosted services and free services for homelabbing
   - SendGrid - https://sendgrid.com/
   - Smtp2Go https://www.smtp2go.com/
 
+# Mail Checking
+  - https://www.mail-tester.com/
+
 # Mail services - Self Hosted
   - Postal - https://github.com/postalserver/postal
   - MailPit - https://github.com/axllent/mailpit (maintained fork of [MailHog](https://github.com/axllent/mailpit#why-rewrite-mailhog))
