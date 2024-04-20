@@ -28,6 +28,7 @@ links to self hosted services and free services for homelabbing
   - MailGun - https://www.mailgun.com/
   - MailerSend - https://www.mailersend.com/
   - SendGrid - https://sendgrid.com/
+  - Smtp2Go https://www.smtp2go.com/
 
 # Mail services - Self Hosted
   - Postal - https://github.com/postalserver/postal
