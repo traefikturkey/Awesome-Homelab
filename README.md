@@ -10,6 +10,9 @@ links to self hosted services and free services for homelabbing
   - Awesome Terraform - https://github.com/shuaibiyy/awesome-terraform
   - Mike Royal's Self Hosted Guid - https://github.com/mikeroyal/Self-Hosting-Guide
 
+# AI / Machine Learning - Self Hosted
+  - TITAN - https://github.com/Djtony707/TITAN - Self-hosted autonomous AI agent with 149 tools, 34 LLM providers (including local Ollama), P2P mesh networking for distributed homelab inference, WebRTC voice chat, and React dashboard. MIT licensed.
+
 # Automation - Free Tier
   - Pipedream - https://pipedream.com/
   - webhook.site- https://webhook.site/
