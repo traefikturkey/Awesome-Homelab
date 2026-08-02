@@ -29,6 +29,7 @@ links to self hosted services and free services for homelabbing
   - MailerSend - https://www.mailersend.com/
   - SendGrid - https://sendgrid.com/
   - Smtp2Go https://www.smtp2go.com/
+  - ZeroSMTP - https://github.com/msgwing/ZeroSMTP (200 emails/day, plain SMTP AUTH — no OAuth setup, good for printers/legacy devices)
 
 # Mail Checking
   - https://www.mail-tester.com/
