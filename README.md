@@ -38,5 +38,8 @@ links to self hosted services and free services for homelabbing
   - MailPit - https://github.com/axllent/mailpit (maintained fork of [MailHog](https://github.com/axllent/mailpit#why-rewrite-mailhog))
   - MailCatcher - https://github.com/sj26/mailcatcher
 
+# Monitoring - Self Hosted
+  - SiteWatcher - https://github.com/NikKurkov/sitewatcher
+
 # ZSH
   - Zsh History - https://jdhao.github.io/2021/03/24/zsh_history_setup/
