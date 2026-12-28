@@ -10,6 +10,9 @@ links to self hosted services and free services for homelabbing
   - Awesome Terraform - https://github.com/shuaibiyy/awesome-terraform
   - Mike Royal's Self Hosted Guid - https://github.com/mikeroyal/Self-Hosting-Guide
 
+# Storage tools
+  - [RAID capacity calculator](https://www.save-my-disk.com/en/raid-capacity-calculator) - Estimate usable capacity and fault tolerance for common RAID layouts before choosing disks. The site discloses affiliate links.
+
 # Automation - Free Tier
   - Pipedream - https://pipedream.com/
   - webhook.site- https://webhook.site/
